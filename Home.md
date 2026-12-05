@@ -18,6 +18,7 @@ hasta un producto funcionando, continuado por otra persona y modificado por el c
 - [[El método]]: las fases, quién hace qué y qué documento sale de cada una.
 - [[Ejemplo resuelto]]: el estacionamiento, de la idea al cambio del cliente.
 - [[Preguntas frecuentes]]: cuentas, herramientas y qué hacer cuando algo falla.
+- [El método](El-método#usar-el-método-en-tus-proyectos-plugin-para-claude-code) en tus proyectos: plugin opcional para Claude Code.
 - [[Licencias y cómo citar]].
 
 ## Descargas

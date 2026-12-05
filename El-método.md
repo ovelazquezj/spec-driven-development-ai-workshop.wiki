@@ -28,3 +28,19 @@ Todas las plantillas tienen la misma forma: encabezado con ID, estado y versión
 está en [`docs/estandar-sdd-taller.md`](https://github.com/ovelazquezj/spec-driven-development-ai-workshop/blob/main/docs/estandar-sdd-taller.md).
 
 El método es una síntesis del autor a partir de Spec Kit, Kiro, OpenSpec y BMAD; no tiene validación empírica propia.
+
+## Usar el método en tus proyectos: plugin para Claude Code
+Fuera del taller, el estándar está empaquetado como un plugin de Claude Code, `sdd-ia`, para usarlo en cualquier proyecto: las 8 fases,
+los 7 documentos, los IDs, las plantillas, el prompt socrático y el script de auditoría de trazabilidad, generalizado a cualquier lenguaje.
+Trae un comando para cada paso (`/sdd-ia:iniciar`, `/sdd-ia:vision`, `/sdd-ia:srs`, `/sdd-ia:disenar`, `/sdd-ia:tareas`,
+`/sdd-ia:implementar T-nn`, `/sdd-ia:verificar`, `/sdd-ia:cr`, `/sdd-ia:relevo`, `/sdd-ia:auditar`) y pide confirmación humana antes de
+editar un documento con `estado: aprobado`: los cambios entran por un CR.
+
+Es un complemento **opcional**, recomendación del autor para quien ya usa Claude Code; no es un requisito del estándar. El taller no lo
+necesita: se imparte con un chat y Copilot en Codespaces, y los participantes trabajan con el kit.
+
+```
+/plugin marketplace add ovelazquezj/sdd-ia-plugin
+/plugin install sdd-ia@sdd-ia
+```
+Repositorio: [ovelazquezj/sdd-ia-plugin](https://github.com/ovelazquezj/sdd-ia-plugin) · código MIT; documentación y plantillas CC BY 4.0.
